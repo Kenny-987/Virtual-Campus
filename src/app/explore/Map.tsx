@@ -145,7 +145,7 @@ const PanoramaViewer = ({ location, onNavigate }: any) => {
 
 const Map = () => {
   const { isLoaded, loadError } = useLoadScript({
-    googleMapsApiKey: "AIzaSyAaEEB8SXLkjWcCDWIwL8TivUdOFeoy4jI"
+    googleMapsApiKey: "redacted"
   });
   const [selectedPlace, setSelectedPlace] = useState<any>(null);
   const [panoramaOpen, setPanoramaOpen] = useState(false);
@@ -286,3 +286,4 @@ const Map = () => {
 };
 
 export default Map;
+
