@@ -1,0 +1,228 @@
+/* Virtual Campus Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+    color: var(--primaryText);
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    font-size: 1.1rem;
+    color: var(--lightGrey);
+    margin: 0;
+  }
+  
+  .tabs {
+    display: flex;
+    border-bottom: 2px solid #ecf0f1;
+    margin-bottom: 25px;
+  }
+  
+  .tab {
+    background: none;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #7f8c8d;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+  }
+  
+  .tab.active-tab {
+    color: var(--softRed);
+    border-bottom-color: var(--lightRed);
+    font-weight: 600;
+  }
+  
+  .filter-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    align-items: center;
+  }
+  
+  .search-container {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+  }
+  
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #95a5a6;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 2px solid #ecf0f1;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  .search-input:focus {
+    border-color: #3498db;
+  }
+  
+  .category-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .filter-icon {
+    color: #7f8c8d;
+  }
+  
+  .category-select {
+    padding: 12px;
+    border: 2px solid #ecf0f1;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+  }
+  
+  .clubs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+  }
+  
+  .club-card {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .club-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .club-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .club-icon {
+    font-size: 2.5rem;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+  }
+  
+  .club-info {
+    flex: 1;
+  }
+  
+  .club-name {
+    margin: 0 0 8px 0;
+    font-size: 1.3rem;
+    color:var(--primaryText);
+  }
+  
+  .club-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #7f8c8d;
+  }
+  
+  .member-count {
+    font-size: 0.9rem;
+  }
+  
+  .join-button {
+    padding: 8px 20px;
+    border: 2px solid var(--lightRed);
+    background: transparent;
+    color: var(--softRed);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .join-button:hover {
+    background: var(--lightRed);
+    color: #fff;
+  }
+  
+  .join-button.joined-button {
+    background: #3498db;
+    color: #fff;
+  }
+  
+  .join-button.joined-button:hover {
+    background: var(--primaryRed);
+  }
+  
+  .club-description {
+    color: var(--lightGrey);
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+  
+  .club-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #ecf0f1;
+  }
+  
+  .recent-activity {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 1;
+  }
+  
+  .activity-text {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+  }
+  
+  .category-tag {
+    background: #ecf0f1;
+    color: #5a6c7d;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    text-transform: capitalize;
+  }
+  
+  .no-results {
+    text-align: center;
+    padding: 40px;
+    color: #7f8c8d;
+  }

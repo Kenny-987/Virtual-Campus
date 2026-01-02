@@ -1,0 +1,25 @@
+.map-container{
+    /* border: 1px solid red; */
+    margin: auto;
+    margin-top: 20px;
+    height: 100vh;
+}
+.map{
+border: 1px solid blueviolet;
+height: 100vh;
+}
+.toggleView{
+    position: absolute;
+    z-index: 1;
+    margin: 10px;
+    padding: 8px 12px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.marker-label {
+    padding: 4px;
+    background: rgb(255, 0, 0);
+    border-radius: 4px;
+    font-weight: bold;
+  }

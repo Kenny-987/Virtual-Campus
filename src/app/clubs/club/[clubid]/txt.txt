@@ -1,0 +1,114 @@
+   <div className="club-page">
+      {/* Header Section */}
+      <div className="back">
+          <button><FontAwesomeIcon icon={faArrowLeft} onClick={()=>router.back()}/></button>
+        </div>
+      {/* <header className="club-header">
+       
+        <div className="club-hero">
+          <div className="club-logo-container">
+            <img src={clubData?.image_url} alt={`${clubData?.name} logo`} className="club-logo" />
+          </div>
+          <div className="club-title-section">
+            <h3 className="club-title">{clubData?.name}</h3>
+          </div>
+        </div>
+      </header> */}
+          <div className="club-card">
+      <div className="card-image-container">
+        <img src={clubData?.image_url} alt={`${clubData?.name} logo`} className="club-logo" />
+        <span className="card-category-badge">{clubData.category}</span>
+      </div>
+
+      <div className="card-content">
+        <h2 className="card-title">{clubData.name}</h2>
+        <p className="card-description">{clubData.description}</p>
+        <button className="card-join-button">Join Club</button>
+      </div>
+    </div>
+      <div className="club-content">
+        {/* About Section */}
+        {/* <section className="club-about">
+          <h2>About Our Club</h2>
+          <p className="club-description">{clubData.description}</p> */}
+          
+          {/* <div className="activities-section">
+            <h3>What We Do</h3>
+            <ul className="activities-list">
+              {clubData.activities.map((activity, index) => (
+                <li key={index} className="activity-item">{activity}</li>
+              ))}
+            </ul>
+          </div> */}
+        {/* </section> */}
+
+        {/* Lecturer Section */}
+        {/* <section className="lecturer-section">
+          <h2>Faculty Advisor</h2>
+          <div className="lecturer-card">
+            <div className="lecturer-image-container">
+              <img 
+                src={clubData.lecturer.image} 
+                alt={clubData.lecturer.name} 
+                className="lecturer-image"
+              />
+            </div>
+            <div className="lecturer-info">
+              <h3 className="lecturer-name">{clubData.lecturer.name}</h3>
+              <p className="lecturer-title">{clubData.lecturer.title}</p>
+              <a href={`mailto:${clubData.lecturer.email}`} className="lecturer-email">
+                {clubData.lecturer.email}
+              </a>
+            </div>
+          </div>
+        </section> */}
+
+        {/* Gallery Section */}
+        {/* <section className="gallery-section">
+          <h2>Club Gallery</h2>
+          <div className="gallery-grid">
+            {clubData.gallery.map((image) => (
+              <div 
+                key={image.id} 
+                className="gallery-item"
+                onClick={() => openModal(image)}
+              >
+                <img 
+                  src={image.src} 
+                  alt={image.alt} 
+                  className="gallery-image"
+                />
+                <div className="gallery-overlay">
+                  <span className="gallery-caption">{image.caption}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section> */}
+
+        {/* Call to Action */}
+        {/* <section className="cta-section">
+          <h2>Join Us!</h2>
+          <p>Ready to capture amazing moments and improve your photography skills?</p>
+          <div className="cta-buttons">
+            <button className="btn-primary">Join the Club</button>
+            <button className="btn-secondary">Contact Us</button>
+          </div>
+        </section> */}
+      </div>
+
+      {/* Modal for gallery images */}
+      {/* {selectedImage && (
+        <div className="modal-overlay" onClick={closeModal}>
+          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+            <button className="modal-close" onClick={closeModal}>&times;</button>
+            <img 
+              src={selectedImage.src} 
+              alt={selectedImage.alt} 
+              className="modal-image"
+            />
+            <p className="modal-caption">{selectedImage.caption}</p>
+          </div>
+        </div>
+      )} */}
+    </div>

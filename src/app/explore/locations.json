@@ -1,0 +1,2310 @@
+[
+    {
+      "id": 1,
+      "name": "Main Gate",
+      "description": "Welcome to Bulawayo Polytechnic. This is the main entrance to the campus.",
+      "image": "/images/main_gate.jpg",
+      "panorama": "/images/main_gate.jpg",
+      "position": { "lat": -20.161057745375736, "lng": 28.59587860042466 },
+      "defaultYaw": 0.7853981633974483,
+      "defaultPitch": 0,
+      "hotspots": [
+        {
+          "id": "toEntrance",
+          "longitude": 0.8,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "Enter the campus",
+          "targetId": 2,
+          "type": "navigation"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Main Entrance",
+      "description": "The main entrance to the campus, leading to the main campus, and parking area.",
+      "image": "/images/main_entrance.jpg",
+      "panorama": "/images/main_entrance.jpg",
+      "position": { "lat": -20.160981163977407, "lng": 28.595640068677742 },
+      "defaultYaw": 0.7853981633974483,
+      "defaultPitch": 0,
+      "hotspots": [
+        {
+          "id": "toMainGate",
+          "longitude": 179.5,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "Go back to the Gate",
+          "targetId": 1,
+          "type": "navigation"
+        },
+        {
+          "id": "toMainCampus",
+          "longitude": 0.6,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "",
+          "targetId": 5,
+          "type": "navigation"
+        },
+        {
+          "id": "toParking",
+          "longitude": 1.95,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "Student and Vistor Parking Area",
+          "targetId": 3,
+          "type": "navigation"
+        },
+        {
+          "id": "infoParking",
+          "longitude": 1.6,
+          "latitude": 0.1,
+          "icon": "/images/information.png",
+          "tooltip": "Student and Visitor Parking Area",
+          "type": "info",
+          "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Pakring Area</h3><p>Whether you are a student or visitor, there is enough room for parking.</p><img src=\"/images/parkingimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+        },
+        {
+          "id": "infoStaffParking",
+          "longitude": -1,
+          "latitude": 0.1,
+          "icon": "/images/information.png",
+          "tooltip": "Staff Parking Area",
+          "type": "info",
+          "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Staff Parking Area</h3><p>Staff Parking Area, No tour available</p></div>"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Student and Visitor Parking Area",
+      "description": "Student and Visitor Parking Area, where students and visitors can park their vehicles.",
+      "image": "/images/parkingimg.jpg",
+      "panorama": "/images/parking_area1.jpg",
+      "position": { "lat": -20.160668389380387, "lng": 28.595713952916174 },
+      "hotspots": [
+        {
+          "id": "toMainEntrance",
+          "longitude": 3,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "Go back to Main Entrance",
+          "targetId": 2,
+          "type": "navigation"
+        },
+        {
+          "id": "topath4",
+          "longitude": -0.1,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "",
+          "targetId": 4,
+          "type": "navigation"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Student and Visitor Parking Area",
+      "description": "Student and Visitor Parking Area, where students and visitors can park their vehicles.",
+      "image": "/images/parking_area2.jpg",
+      "panorama": "/images/parking_area2.jpg",
+      "position": { "lat": -20.16040296396247, "lng": 28.595789968429823 },
+      "hotspots": [
+        {
+          "id": "toMainEntrance",
+          "longitude": 3,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "",
+          "targetId": 3,
+          "type": "navigation"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Security Post",
+      "description": "This a security checkpoint found in the main entrance of the campus",
+      "image": "/images/security_postimg.jpg",
+      "panorama": "/images/security_post.jpg",
+      "position": { "lat": -20.16092116000182, "lng": 28.595526170002623 },
+      "hotspots": [
+        {
+          "id": "toMainEntrance",
+          "longitude": -1.7,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "To Main Entrance",
+          "targetId": 2,
+          "type": "navigation"
+        },
+        {
+          "id": "enter",
+          "longitude": 0.4,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "To Main Main Campus",
+          "targetId": 6,
+          "type": "navigation"
+        },
+        {
+          "id": "infoSecurity",
+          "longitude": 0,
+          "latitude": 0.3,
+          "icon": "/images/information.png",
+          "tooltip": "Security Post",
+          "type": "info",
+          "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Security Post</h3><p>This a security checkpoint found in the main entrance of the campus</p><img src=\"/images/security_postimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Poly",
+      "description": "Explore our campus",
+      "image": "/images/main_campus_admin.jpg",
+      "panorama": "/images/main_campus_admin.jpg",
+      "position": { "lat": -20.160895462853407, "lng": 28.595292574915323 },
+      "defaultYaw": 1.5707963267948966,
+      "defaultPitch": 0,
+      "hotspots": [
+        {
+          "id": "toMainEntrance",
+          "longitude": -1,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "To Security Post",
+          "targetId": 5,
+          "type": "navigation"
+        },
+        {
+          "id": "schoto",
+          "longitude": 0.9,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "To SCHOTO and Dining Hall",
+          "targetId": 7,
+          "type": "navigation"
+        },
+        {
+          "id": "main",
+          "longitude": 2,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "Explore Further",
+          "targetId": 24,
+          "type": "navigation"
+        },
+        {
+          "id": "mechanical",
+          "longitude": 3.6,
+          "latitude": -0.1,
+          "icon": "/images/up-arrow.png",
+          "tooltip": "To Mechanical Engineering Department",
+          "targetId": 8,
+          "type": "navigation"
+        },
+        {
+          "id": "infoSecurity",
+          "longitude": -0.3,
+          "latitude": 0.2,
+          "icon": "/images/information.png",
+          "tooltip": "Security Post",
+          "type": "info",
+          "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Security Post</h3><p>This a security checkpoint found in the main entrance of the campus</p><img src=\"/images/security_postimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+        }
+      ]
+    },
+    {
+        "id": 7,
+        "name": "Path to SCHOTO",
+        "description": "Follow this path, the admin block is also along your to SCHOTO",
+        "image": "/images/adminimg.jpg",
+        "panorama": "/images/toschoto1.jpg",
+        "position": { "lat": -20.161289733379512, "lng": 28.595170100667552 },
+        "defaultYaw": 3,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "",
+            "targetId": 6,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude": 3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Continue to SCHOTO and Dining Hall",
+            "targetId": 10,
+            "type": "navigation"
+          },
+          {
+            "id": "infoAdmin",
+            "longitude": 0.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Admin Block",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Administration Block</h3><p>For all inquries and in depth information about courses and any information regarding the college. Visit the admin block</p><img src=\"/images/adminimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%;border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "",
+        "description": "",
+        "image": "/images/mechanicalpath1.jpg",
+        "panorama": "/images/mechanicalpath1.jpg",
+        "position": { "lat":-20.160655007407385, "lng": 28.59539120556276 },
+        "defaultYaw": 6,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Continue to Mechanical Engineering Department",
+            "targetId":9,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude": 3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "",
+            "targetId": 6,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "",
+        "description": "",
+        "image": "/images/mechanicalpath2.jpg",
+        "panorama": "/images/mechanicalpath2.jpg",
+        "position": { "lat":-20.160546738959138, "lng":  28.595418027653956 },
+        "defaultYaw": 6,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -0.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Continue to Mechanical Engineering Department",
+            "targetId":53,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude": 3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "",
+            "targetId": 8,
+            "type": "navigation"
+          },
+          {
+            "id": "infoSecurity",
+            "longitude": -0.3,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Mechanical Engineering",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Mechanical Engineering</h3><p>Mechanical engineering</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "",
+        "description": "",
+        "image": "/images/toschoto2.jpg",
+        "panorama": "/images/toschoto2.jpg",
+        "position": { "lat":-20.161584098688486, "lng":  28.595120302429805 },
+        "defaultYaw": 6,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":8,
+            "type": "navigation"
+          },
+          {
+            "id": "dh",
+            "longitude": -1.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Dining hall",
+            "targetId": 22,
+            "type": "navigation"
+          },
+          {
+            "id": "schoto",
+            "longitude":-2.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Continue to SCHOTO",
+            "targetId": 11,
+            "type": "navigation"
+          },
+          {
+            "id": "infoDh",
+            "longitude": -1.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Dining Hall",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Dining Hall</h3><p>The Bulawayo Poly Dining Hall. This is where you have your meals on campus as a resident student</p><img src=\"/images/dhimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "",
+        "description": "",
+        "image": "/images/toschoto3.jpg",
+        "panorama": "/images/toschoto3.jpg",
+        "position": { "lat":-20.161824553663482, "lng":  28.594962052083286 },
+        "defaultYaw": 5,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -1.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":10,
+            "type": "navigation"
+          },
+          {
+            "id": "schoto",
+            "longitude":2.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Continue to SCHOTO",
+            "targetId": 12,
+            "type": "navigation"
+          },
+          {
+            "id": "infoDh",
+            "longitude": 0.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Basketball Court",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Baskeball Court</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Schoto",
+        "description": "",
+        "image": "/images/schoto.jpg",
+        "panorama": "/images/schoto.jpg",
+        "position": { "lat":-20.162017169160883, "lng":  28.594821236094628},
+        "defaultYaw": 2,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -1.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":11,
+            "type": "navigation"
+          },
+          {
+            "id": "schoto",
+            "longitude":2.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 14,
+            "type": "navigation"
+          },
+          {
+            "id": "infoBank",
+            "longitude": 3.1,
+            "latitude": 0.1,
+            "icon": "/images/information.png",
+            "tooltip": "ZB Bank",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>ZB Bank</h3><p>All fees can be payment on campus for convenience</p><img src=\"/images/zbimg.png\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Schoto",
+        "description": "The School of Hospitality and tourism",
+        "image": "/images/schoto1.jpg",
+        "panorama": "/images/schoto1.jpg",
+        "position": { "lat":-20.16206626718972, "lng":  28.594764909702782},
+        "defaultYaw": 8,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -1.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":12,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude":1.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 15,
+            "type": "navigation"
+          },
+          {
+            "id": "infoBank",
+            "longitude": 3.1,
+            "latitude": 0.1,
+            "icon": "/images/information.png",
+            "tooltip": "ZB Bank",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>ZB Bank</h3><p>All fees can be payment on campus for convenience</p><img src=\"/images/zbimg.png\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          },
+          {
+            "id": "infoSchoto",
+            "longitude": 0,
+            "latitude": 0.1,
+            "icon": "/images/information.png",
+            "tooltip": "Schoto",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Schoto</h3><p>The School of Hospitality and tourism. For all hotel, catering and tourism courses</p><img src=\"/images/schotoimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "",
+        "description": "",
+        "image": "/images/clinic1.jpg",
+        "panorama": "/images/clinic1.jpg",
+        "position": { "lat":-20.162027240550966,   "lng":  28.594595930521145},
+        "defaultYaw": 8,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":14,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude":2.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 17,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":3.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Clinic",
+            "targetId": 16,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Clinic",
+        "description": "",
+        "image": "/images/clinic.jpg",
+        "panorama": "/images/clinic.jpg",    
+        "position": { "lat":-20.1619051248817,   "lng":  28.59460397714855},
+        "defaultYaw": 5.2,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": 0.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":15,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude":1.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 17,
+            "type": "navigation"
+          },
+          {
+            "id": "infoClinic",
+            "longitude": -0.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Clinic",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Clinic</h3><p>Bulawayo poly has an on campus clinic, free of charge for students</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "",
+        "description": "",
+        "image": "/images/exploreschoto.jpg",
+        "panorama": "/images/exploreschoto.jpg",
+        "position": { "lat":-20.16190134810689,    "lng":  28.594252607751805},
+        "defaultYaw": 8,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"",
+            "targetId":15,
+            "type": "navigation"
+          },
+          {
+            "id": "main",
+            "longitude":-2.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 18,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":0.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 16,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 2,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Student Residence",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Student Residence</h3><p>Ahead is the student accommodation block. However no tour is available yet</p></div>"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "",
+        "description": "",
+        "image": "/images/explore1.jpg",
+        "panorama": "/images/explore1.jpg",
+        "position": { "lat":-20.161461982671167,    "lng": 28.59432905069788},
+        "defaultYaw": 3,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -3.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Explore Further",
+            "targetId":17,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":-0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 19,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": -2.7,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Student Residence",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Student Residence</h3><p>Student Accommodation</p></div>"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "",
+        "description": "",
+        "image": "/images/explore2.jpg",
+        "panorama": "/images/explore2.jpg",
+       
+        "position": { "lat": -20.16126504014437, "lng":28.594423660009827},
+        "defaultYaw": 3,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": -3.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Explore Further",
+            "targetId":18,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":-0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 20,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "",
+        "description": "",
+        "image": "/images/explore3.jpg",
+        "panorama": "/images/explore3.jpg",
+        "position": { "lat": -20.161108161649906, "lng":28.594557953386257},
+        "defaultYaw": 2,
+        "defaultPitch": 0,
+        "hotspots": [
+        {
+            "id": "back",
+            "longitude": 2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Clinic and Residency",
+            "targetId":19,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":1.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Dining hall",
+            "targetId": 21,
+            "type": "navigation"
+          },
+          {
+            "id": "explore1",
+            "longitude":3.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 25,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-1.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Mechanical and Electrical Department",
+            "targetId": 23,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "",
+        "description": "",
+        "image": "/images/todh1.jpg",
+        "panorama": "/images/todh1.jpg",
+        
+        "position": { "lat":-20.161493445935616,  "lng":28.59464838822811},
+        "defaultYaw": 5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":3.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 20,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Dining hall",
+            "targetId": 22,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Student Residence",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Student Residence</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Dining Hall",
+        "description": "Fuel your academic journey at our campus dining hall, where fresh, locally-sourced ingredients meet diverse culinary options in a vibrant community atmosphere. From all-you-care-to-eat variety to study-friendly spaces with extended hours, we're here to nourish both your body and your ambitions.",
+        "image": "/images/dh.jpg",
+        "panorama": "/images/dh.jpg",
+        "position": { "lat":-20.161555305784745,  "lng":28.59485790928932},
+        "defaultYaw": 0,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-1.4,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 21,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":1.1,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 10,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Dining Hall",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Dining Hall</h3><p>Fuel your academic journey at our campus dining hall, where fresh, locally-sourced ingredients meet diverse culinary options in a vibrant community atmosphere. From all-you-care-to-eat variety to study-friendly spaces with extended hours, we're here to nourish both your body and your ambitions.</p><img src=\"/images/dhimg.png\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          },
+          {
+            "id": "infores",
+            "longitude": 3.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Student Residence",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Dining hall</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection.jpg",
+        "panorama": "/images/intersection.jpg",
+        "position": { "lat":-20.16073526429946,  "lng":28.59466021603416},
+        "defaultYaw": 1,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":1,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 26,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-2.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Main Gate and Admin",
+            "targetId": 24,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-0.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Dining Hall and Residency",
+            "targetId": 20,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":2.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical and Electrical Engineering",
+            "targetId": 10,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "",
+        "description": "",
+        "image": "/images/togate.jpg",
+        "panorama": "/images/togate.jpg",
+        "position": { "lat":-20.160840580275426,  "lng":28.59502610622045},
+        "defaultYaw": 2,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":1.9,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Explore Further",
+            "targetId": 23,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-1.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Main Gate and Admin",
+            "targetId": 6,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "",
+        "description": "",
+        "image": "/images/intersectionpath.jpg",
+        "panorama": "/images/intersectionpath.jpg",
+        "position": { "lat":-20.160953884240506,   "lng":28.59440919819004},
+        "defaultYaw": 2,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":1.7,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 26,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-1.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Dining hall",
+            "targetId": 20,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":3.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Mechanical and Electrical Department",
+            "targetId": 23,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection1.jpg",
+        "panorama": "/images/intersection1.jpg",
+        "position": { "lat":-20.16075497277392,   "lng":28.594208032502873},
+        "defaultYaw": 3,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":3.2,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 29,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":2.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Civil Engineering",
+            "targetId": 27,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":0,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Dining hall",
+            "targetId": 25,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":-0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Mechanical and Electrical Department",
+            "targetId": 23,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "",
+        "description": "",
+        "image": "/images/btech.jpg",
+        "panorama": "/images/btech.jpg",
+        "position": { "lat":-20.160827990935466,   "lng":28.59401491345661},
+        "defaultYaw": 1,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore2",
+            "longitude":1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Civil Engineering",
+            "targetId": 28,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":-2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Mechanical and Electrical Department",
+            "targetId": 26,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0.4,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Btech",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Btech</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection3.jpg",
+        "panorama": "/images/intersection3.jpg",
+        "position": { "lat":-20.160931223448635,   "lng":28.593733281529683},
+        "defaultYaw": 4,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore2",
+            "longitude":-2.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Civil Engineering",
+            "targetId": 28,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-0.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 29,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":1.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Mechanical and Electrical Department",
+            "targetId": 27,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": -1.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Canteen",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Canteen</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "name": "",
+        "description": "",
+        "image": "/images/hblock.jpg",
+        "panorama": "/images/hblock.jpg",
+        "position": { "lat":-20.16049563213022,   "lng":28.593800336759926},
+        "defaultYaw":2,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore2",
+            "longitude":-1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Civil Engineering",
+            "targetId": 28,
+            "type": "navigation"
+          },
+          {
+            "id": "explore1",
+            "longitude":-0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the Canteen",
+            "targetId": 32,
+            "type": "navigation"
+          },
+          {
+            "id": "explore5",
+            "longitude":-2.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Main Entrance, Admin and Dining Hall",
+            "targetId": 26,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":2.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId":30,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Commerce",
+            "targetId": 38,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Sports Ground",
+            "targetId": 31,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Applied Sciences",
+        "description": "Research-focused programs connecting scientific theory with practical applications across multiple industries.",
+        "image": "/images/appscience.jpg",
+        "panorama": "/images/appscience.jpg",
+        "position": { "lat":-20.16035463121163,   "lng":28.594022960090392},
+        "defaultYaw":1,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-2,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the Canteen",
+            "targetId": 29,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":0.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Library",
+            "targetId": 43,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Applied Sciences Department",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Applied Sciences</h3><p>Research-focused programs connecting scientific theory with practical applications across multiple industries.</p><img src=\"/images/appsciimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "name": "",
+        "description": "",
+        "image": "/images/togrounds.jpg",
+        "panorama": "/images/togrounds.jpg",
+        "position": { "lat":-20.160422613812177,   "lng":28.59365281526299},
+        "defaultYaw":1,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-2,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 29,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":0.9,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the sports grounds",
+            "targetId": 33,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":-0.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the Canteen",
+            "targetId": 32,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0.5,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Sports Ground",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Applied Sciences</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "name": "Canteen",
+        "description": "Quick meals, affordable prices, and a place to grab food between classes.",
+        "image": "/images/canteen.jpg",
+        "panorama": "/images/canteen.jpg",
+        "position": { "lat":-20.160855687461552,   "lng":28.593328267994814},
+        "defaultYaw":3,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore2",
+            "longitude":0.1,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the sports grounds",
+            "targetId": 33,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":1.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 29,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Sports Ground",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Sports ground</h3><p>Sports ground with regulation fields for soccer, handball, and athletics. Used for college team training, competitions, and recreational leagues.</p><img src=\"/images/groundsimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          },
+          {
+            "id": "infoC",
+            "longitude": 2.9,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Canteen",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Canteen</h3><p>Quick meals, affordable prices, and a place to grab food between classes</p><img src=\"/images/canteenimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "name": "Grounds",
+        "description": "Sports ground with regulation fields for soccer, handball, and athletics. Used for college team training, competitions, and recreational leagues",
+        "image": "/images/grounds.jpg",
+        "panorama": "/images/grounds.jpg",
+        "position": { "lat" :-20.160170826254245,   "lng":28.59288570353822},
+        "defaultYaw":3,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-3.2,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Canteen",
+            "targetId": 32,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":-0.4,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Netball and Tennis Courts",
+            "targetId": 34,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Commerce",
+            "targetId": 38,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":2.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department",
+            "targetId": 31,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Sports Ground",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Sports Ground</h3><p>Sports ground with regulation fields for soccer, handball, and athletics. Used for college team training, competitions, and recreational leagues.</p><img src=\"/images/groundsimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          },
+          {
+            "id": "infoC",
+            "longitude": 2.9,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Canteen",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Canteen</h3><p>Quick meals, affordable prices, and a place to grab food between classes</p><img src=\"/images/canteenimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "name": "Courts",
+        "description": "Entrance to courts",
+        "image": "/images/courtspath.jpg",
+        "panorama": "/images/courtspath.jpg",
+        "position": { "lat" :-20.15978412003097,   "lng":28.592529261264087},
+        "defaultYaw":3,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-2.6,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Sports Ground",
+            "targetId": 33,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":0.6,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Follow path to courts, believe it or not, this is the way",
+            "targetId": 35,
+            "type": "navigation"
+          },
+          {
+            "id": "infoC",
+            "longitude": -2.6,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Sports Ground",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Sports Ground</h3><p>Sports ground with regulation fields for soccer, handball, and athletics. Used for college team training, competitions, and recreational leagues.</p><img src=\"/images/groundsimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "",
+        "description": "Entrance to courts",
+        "image": "/images/tocourts.jpg",
+        "panorama": "/images/tocourts.jpg",
+        "position": { "lat" :-20.159546348232983,   "lng":28.592233373258633},
+        "defaultYaw":0,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the sports grounds",
+            "targetId": 34,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":0.4,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Enter the Courts",
+            "targetId": 36,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 36,
+        "name": "Netball Court",
+        "description": "Our netball court hosts team training sessions, competitive matches, and casual games for students of all skill levels.",
+        "image": "/images/netball.jpg",
+        "panorama": "/images/netball.jpg",
+        "position": { "lat" :-20.15971278852388,   "lng":28.592089458833108},
+        "defaultYaw":6,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-0.75,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the Tennis court",
+            "targetId": 37,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":2.5,
+            "latitude": -0.2,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Exit The Courts",
+            "targetId": 35,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Netball Court",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Netball Court</h3><p>Our netball court hosts team training sessions, competitive matches, and casual games for students of all skill levels.</p><img src=\"/images/netballimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 37,
+        "name": "Tennis Court",
+        "description": "Tennis Court",
+        "image": "/images/tennis.jpg",
+        "panorama": "/images/tennis.jpg",
+        "position": { "lat" :-20.16007593036664,   "lng":28.592073340411762},
+        "defaultYaw":6,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To the Netball court",
+            "targetId": 36,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Tennis Court",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Tennis Court</h3><p>Tennis courts available for lessons, tournaments, and pickup games with friends between classes.</p><img src=\"/images/tennisimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 38,
+        "name": "",
+        "description": "",
+        "image": "/images/tocomms.jpg",
+        "panorama": "/images/tocomms.jpg",
+        "position": { "lat" :-20.160186169689656,   "lng":28.593682879079953},
+        "defaultYaw":6,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Sports Grounds",
+            "targetId": 33,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Commerce",
+            "targetId": 39,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":3.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department, Canteen and Main Entrance",
+            "targetId": 29,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 39,
+        "name": "",
+        "description": "",
+        "image": "/images/comms1.jpg",
+        "panorama": "/images/comms1.jpg",
+        "position": { "lat" :-20.159834916682588,   "lng":28.593555083097918},
+        "defaultYaw":7,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Sports Grounds",
+            "targetId": 33,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":0.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "More Commerce Buildings",
+            "targetId": 39,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":1.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "More Commerce Buildings, Library",
+            "targetId": 40,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":3.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department, Canteen and Main Entrance",
+            "targetId": 38,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 40,
+        "name": "",
+        "description": "",
+        "image": "/images/comms2.jpg",
+        "panorama": "/images/comms2.jpg",
+        "position": { "lat" :-20.159753858183787,   "lng":28.5937830435042},
+        "defaultYaw":7,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore1",
+            "longitude":-1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Sports Grounds, More Commerce Buildings",
+            "targetId": 39,
+            "type": "navigation"
+          },
+          {
+            "id": "explore",
+            "longitude":0.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "More Commerce Buildings",
+            "targetId": 39,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":1.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Secondary Entrance/Exit",
+            "targetId": 40,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":3.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Applied Science Department, Canteen and Library",
+            "targetId": 41,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 41,
+        "name": "Library",
+        "description": "",
+        "image": "/images/libraryimg.jpg",
+        "panorama": "/images/library.jpg",
+        "position": { "lat" :-20.159999195106877,   "lng":28.593879753974722},
+        "defaultYaw":2,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department, Civil Engineering",
+            "targetId": 43,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":4.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Tuckshop",
+            "targetId": 42,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":3.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Commerce",
+            "targetId": 40,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 1.8,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Library",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Library</h3><p>Our library offers quiet study spaces, research resources, and group work areas </p><img src=\"/images/libraryimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          },
+          {
+            "id": "info2",
+            "longitude": 0.3,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Applied Sciences Department Admin",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Applied Sciences</h3><p>Research-focused programs connecting scientific theory with practical applications across multiple industries.</p><img src=\"/images/appsciimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 42,
+        "name": "Tuckshop",
+        "description": "The tuckshop stocks snacks, drinks, stationery, and essentials for students who need a quick bite or forgot something important.",
+        "image": "/images/tuckshopimg.jpg",
+        "panorama": "/images/tuckshop.jpg",
+        "position": { "lat" :-20.15994083305639,   "lng":28.59399718813691},
+        "defaultYaw":0,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Library",
+            "targetId": 41,
+            "type": "navigation"
+          },
+          {
+            "id": "info",
+            "longitude": 0.6,
+            "latitude": 0.2,
+            "icon": "/images/information.png",
+            "tooltip": "Tuckshop",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>TuckShop</h3><p>The tuckshop stocks snacks, drinks, stationery, and essentials for students who need a quick bite or forgot something important.</p><img src=\"/images/tuckshopimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 43,
+        "name": "",
+        "description": "",
+        "image": "/images/appscienceback.jpg",
+        "panorama": "/images/appscienceback.jpg",
+        "position": { "lat" :-20.160102949816935,   "lng":28.593906234237487},
+        "defaultYaw":0,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-1.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department",
+            "targetId": 30,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":1.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Ithonzi Lamanzi, Electrical Engineering",
+            "targetId": 44,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":0.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Commerce",
+            "targetId": 41,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": 0,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Library",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Library</h3><p></p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 44,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection5.jpg",
+        "panorama": "/images/intersection5.jpg",
+        "position": { "lat" :-20.160052153250266,   "lng":28.594130740688584},
+        "defaultYaw":0,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-1.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Ithonzi Lamanzi, Electrical Engineerin",
+            "targetId": 45,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Library",
+            "targetId": 43,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":0.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department Admin",
+            "targetId": 41,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 45,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection6.jpg",
+        "panorama": "/images/intersection6.jpg",
+        "position": { "lat" :-20.16001324523058,  "lng":28.594200970911754},
+        "defaultYaw":4,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-2.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Ithonzi Lamanzi, Commerce",
+            "targetId": 46,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":2.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Library, Applied Sciences",
+            "targetId": 44,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-0.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Electrical Engineering",
+            "targetId": 47,
+            "type": "navigation"
+          }
+
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Ithonzi Lamanzi",
+        "description": "Bulawayo Polytechnic water factory. Yes the college can produce purified water",
+        "image": "/images/ithonziimg.jpg",
+        "panorama": "/images/ithonzi.jpg",
+        "position": { "lat" :-20.15984572447942,  "lng":28.594157220936665},
+        "defaultYaw":8,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":2.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Commerce",
+            "targetId": 43,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":0.15,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department, Adult Education, Library",
+            "targetId": 45,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude":1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Ithonzi Lamanzi",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Ithonzi Lamanzi</h3><p>Bulawayo Polytechnic water factory. Yes the college can produce purified water</p><img src=\"/images/ithonziimg.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+        ]
+      },
+      {
+        "id": 47,
+        "name": "",
+        "description": "",
+        "image": "/images/intersection7.jpg",
+        "panorama": "/images/intersection7.jpg",
+        "position": { "lat" :-20.159909490463964,  "lng":28.59441741815691},
+        "defaultYaw":4,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":2.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department, Library",
+            "targetId": 45,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":4.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Secondary Entrance/Exit",
+            "targetId": 45,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical and Electrical Engineering",
+            "targetId": 48,
+            "type": "navigation"
+          }
+
+
+        ]
+      },
+      {
+        "id": 48,
+        "name": "",
+        "description": "",
+        "image": "/images/toelectrical.jpg",
+        "panorama": "/images/toelectrical.jpg",
+        "position": { "lat" :-20.159758181303413,  "lng":28.59473402985075},
+        "defaultYaw":5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":2.4,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Secondary Entrance/Exit",
+            "targetId": 45,
+            "type": "navigation"
+          },
+          {
+            "id": "explore6",
+            "longitude":0,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Plumbing, Mechanical Engineering",
+            "targetId": 51,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":1.9,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Applied Sciences Department, Library",
+            "targetId": 47,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Workshop",
+            "targetId": 49,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-1.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering",
+            "targetId": 50,
+            "type": "navigation"
+          }
+
+
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Mechanical Engineering Technicians Department",
+        "description": "",
+        "image": "/images/workshop.jpg",
+        "panorama": "/images/workshop.jpg",
+        "position": { "lat" :-20.159670638078502,  "lng":28.59464192464951},
+        "defaultYaw":5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":2.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering",
+            "targetId": 50,
+            "type": "navigation"
+          },
+
+          {
+            "id": "explore4",
+            "longitude":3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering, Plumbing",
+            "targetId": 48,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-1.3,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education",
+            "targetId": 48,
+            "type": "navigation"
+          }
+
+
+        ]
+      },
+      {
+        "id": 50,
+        "name": "Electrical Engineering",
+        "description": "Learn and practice elecrical engineering and become a certfied professional",
+        "image": "/images/electrical.jpg",
+        "panorama": "/images/electrical.jpg",
+        "position": { "lat" :-20.15973019703958,  "lng":28.594924182257877},
+        "defaultYaw":5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":0.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Plumbing",
+            "targetId": 51,
+            "type": "navigation"
+          },
+          {
+            "id": "explore2",
+            "longitude":1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering Technicians Department",
+            "targetId": 49,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":-0.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering",
+            "targetId": 52,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Secondary Entrance/Exit, Applied Sciences",
+            "targetId": 48,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": -1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Electrical Engineering Department",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Electrical Engineering</h3><p>Learn and practice elecrical engineering and become a certfied professional</p><img src=\"/images/electrical.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+
+        ]
+      },
+      {
+        "id": 51,
+        "name": "Plumbing",
+        "description": "",
+        "image": "/images/plumbing.jpg",
+        "panorama": "/images/plumbing.jpg",
+        "position": { "lat" : -20.159825876629583,  "lng":28.59477129635469},
+        "defaultYaw":1,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":3.8,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering",
+            "targetId": 50,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":-0.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering",
+            "targetId": 52,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Adult Education, Secondary Entrance/Exit, Applied Sciences,Mechanical Engineering Technicians Department",
+            "targetId": 48,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": -1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Plumbing Department",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Library</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+
+
+        ]
+      },
+      {
+        "id": 52,
+        "name": "",
+        "description": "",
+        "image": "/images/tomech.jpg",
+        "panorama": "/images/tomech.jpg",
+        "position": { "lat" : -20.159929109805663,  "lng":28.59481152948711},
+        "defaultYaw":3,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering",
+            "targetId": 50,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":2.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering",
+            "targetId": 48,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-1.5,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Plumbing",
+            "targetId": 51,
+            "type": "navigation"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "name": "Mechanical Engineering",
+        "description": "Our Mechanical Engineering program combines theoretical foundations with hands-on workshop experience in design, manufacturing, and problem-solving. Students work with industry-standard equipment and software while tackling real engineering challenges.",
+        "image": "/images/mechanical.jpg",
+        "panorama": "/images/mechanical.jpg",
+        "position": { "lat" :-20.160394183125128,  "lng":28.59534640372209},
+        "defaultYaw":4.5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-0.7,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "To Main Entrance, Admin",
+            "targetId": 9,
+            "type": "navigation"
+          },
+          {
+            "id": "explore4",
+            "longitude":1.6,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Applied Sciences Department, Secondary Exit",
+            "targetId": 48,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-3.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Production Engineering",
+            "targetId": 54,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": -1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Mechanical Engineering",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Mechanical Engineering</h3><p>Our Mechanical Engineering program combines theoretical foundations with hands-on workshop experience in design, manufacturing, and problem-solving. Students work with industry-standard equipment and software while tackling real engineering challenges</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "name": "Production Engineering",
+        "description": "",
+        "image": "/images/production.jpg",
+        "panorama": "/images/production.jpg",
+        "position": { "lat" :-20.16017010501744,  "lng":28.59541460455291},
+        "defaultYaw":4.5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":0,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Mechanical Engineering, Main Entrance",
+            "targetId": 53,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-3.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering",
+            "targetId": 55,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": -1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Production Engineering",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Library</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "name": "Electrical Engineering",
+        "description": "",
+        "image": "/images/electrical2.jpg",
+        "panorama": "/images/electrical2.jpg",
+        "position": { "lat" :-20.159972702608393,  "lng":28.5954799636824471},
+        "defaultYaw":4.5,
+        "defaultPitch": 0,
+        "hotspots": [
+          {
+            "id": "explore",
+            "longitude":-0.2,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip":"Production Engineering, Mechanical Engineering",
+            "targetId": 54,
+            "type": "navigation"
+          },
+          {
+            "id": "explore3",
+            "longitude":-3.1,
+            "latitude": -0.1,
+            "icon": "/images/up-arrow.png",
+            "tooltip": "Electrical Engineering Block",
+            "targetId": 54,
+            "type": "navigation"
+          },
+          {
+            "id": "info1",
+            "longitude": -1.5,
+            "latitude": 0.3,
+            "icon": "/images/information.png",
+            "tooltip": "Electrical Engineering",
+            "type": "info",
+            "content": "<div style=\"padding:8px; max-width:250px;\"><h3>Library</h3><p>Bc</p><img src=\"/images/security_post.jpg\" alt=\"Jojo Tank\" style=\"width:100%; border-radius:6px;\" /></div>"
+          }
+        ]
+      }
+
+
+  ]
+ 

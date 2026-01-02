@@ -1,0 +1,176 @@
+.club-page {
+  margin-top: 10px;
+}
+
+.club-hero {
+  width: 100%;
+}
+
+.club-logo-container {
+  position: relative; /* allows overlay & text positioning */
+  width: 100%;
+  margin: auto;
+}
+
+.club-logo-container img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Dark overlay */
+.club-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Text over image */
+.club-title-section {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  color: white;
+}
+
+
+.join-button{
+  right: 16px;
+  background-color: var(--softRed);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 20px auto;
+  display: block;
+  cursor: pointer;
+  border: none;
+}
+.join-button:hover {
+  background-color: var(--primaryRed);
+}
+.club-title {
+  font-size: 38px;
+  margin: 0;
+}
+.club-content{
+  display: flex;
+  background-color: #f1f1f1;
+  padding: 10px;
+}
+.club-about{
+  width: 48%;
+padding: 10px;
+border-right: 1px solid var(--lightGrey);
+}
+.club-content h2{
+  color: var(--primaryText);
+}
+.club-about .club-description {
+  font-size: 16px;
+  color: var(--lightGrey);
+}
+.club-meta{
+  width: 48%;
+  padding: 10px;
+  border-radius: 8px;
+}
+.lecturer-name{
+  font-size: 16px;
+  color: var(--primaryText);
+  font-weight: bold;
+}
+.lecturer-email{
+  font-size: 14px;
+  color: var(--lightGrey);
+}
+.posts-title{
+  text-align: center;
+  color: var(--primaryText);
+  font-size: 24px;
+  margin: 20px 0;
+}
+.posts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.post-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+.post-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.post-content {
+  padding: 15px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.post-title {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.post-visibility {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.post-visibility.public {
+  background-color: #e0f7e9;
+  color: #0a865a;
+}
+
+.post-visibility.internal {
+  background-color: #f5e0e0;
+  color: #a12a2a;
+}
+
+.post-text {
+  margin: 10px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.post-meta strong{
+  color:var(--lightGrey);
+}
+.post-meta p {
+  margin: 5px 0;
+  color: var(--lightGrey);
+  font-size: 0.9rem;
+}
+
+.post-date {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #888;
+}

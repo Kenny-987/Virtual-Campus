@@ -1,0 +1,220 @@
+.navigation{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #fff; */
+    padding: 0px 10px; 
+    align-items: center ;
+    margin-top: 10px;
+}
+.links {
+    display: flex;
+    gap: 50px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: #fff;
+    box-shadow: 
+        5px 5px 15px #bebebe,
+        -5px -5px 15px #ffffff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+
+.links .link {
+    list-style-type: none;
+    position: relative;
+}
+
+
+.links .link a {
+    text-decoration: none;
+    font-size: 16px;
+    color: var(--primaryText);
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    position: relative;
+    display: inline-block;
+}
+
+
+.links .link a:hover {
+    background: rgba(0, 0, 0, 0.05);
+    transform: translateY(-1px);
+}
+
+.links .link a:active {
+    transform: translateY(0);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+
+.links .link a::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--softRed);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    opacity: 0.6;
+}
+
+.links .link a:hover::after {
+    width: 80%;
+}
+.join {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+}
+
+.join-btn {
+    border: none;
+    border-radius: 30px;
+    padding: 0;
+    cursor: pointer;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.join .login {
+    background: var(--softRed);
+
+}
+
+.join .login:hover {
+    background: var(--primaryRed);
+    transform: translateY(-2px);
+}
+
+
+.join .register {
+    background: transparent;
+    border: 1px solid var(--softRed);
+}
+
+.join .register:hover {
+    background: var(--softRed);
+    transform: translateY(-2px);
+}
+
+
+.join-btn  {
+    display: block;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 6px 12px;
+    transition: color 0.3s ease;
+}
+
+
+.join .login {
+    color: #ffffff;
+}
+
+
+.join .register {
+    color: #dc2626;
+}
+
+.join-btn:last-child:hover a {
+    color: #ffffff;
+}
+
+/* Active/pressed state */
+.join-btn:active {
+    transform: translateY(0);
+}
+
+/* Subtle ripple effect on click */
+.join-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease, height 0.3s ease;
+}
+
+.join-btn:active::before {
+    width: 120px;
+    height: 120px;
+}
+.logo {
+    color: var(--primaryText);
+    background-clip: text;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Hover effect */
+.logo:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {.navigation{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #fff; */
+    padding: 0px 10px; 
+    align-items: center ;
+    margin-top: 10px;
+}
+    .links {
+        display: flex;
+        gap: 50px;
+        padding: 10px 20px;
+        border-radius: 50px;
+        background: #fff;
+        box-shadow: 
+            5px 5px 15px #bebebe,
+            -5px -5px 15px #ffffff;
+        border: none;
+        transition: all 0.3s ease;
+        overflow: hidden;
+    }
+    .links .link a {
+        text-decoration: none;
+        font-size: 16px;
+        color: var(--primaryText);
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 12px;
+        transition: all 0.2s ease;
+        position: relative;
+        display: inline-block;
+    }
+    
+  .join {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        display: none;
+    }
+    
+   /*   .join-btn {
+        width: 100%;
+    }
+    
+    .join-btn a {
+        padding: 14px 20px;
+        font-size: 15px;
+    } */
+}
